@@ -1,0 +1,24 @@
+C:\Programm Files\Projects\AndonWatcher\bin\Release\AndonTracker.exe.config
+C:\Programm Files\Projects\AndonWatcher\bin\Release\AndonTracker.exe
+C:\Programm Files\Projects\AndonWatcher\bin\Release\AndonTracker.pdb
+C:\Programm Files\Projects\AndonWatcher\bin\Release\AndonTracker.xml
+C:\Programm Files\Projects\AndonWatcher\obj\Release\AndonTracker.vbproj.AssemblyReference.cache
+C:\Programm Files\Projects\AndonWatcher\obj\Release\AndonTracker.AndonWatcher.resources
+C:\Programm Files\Projects\AndonWatcher\obj\Release\AndonTracker.Resources.resources
+C:\Programm Files\Projects\AndonWatcher\obj\Release\AndonTracker.vbproj.GenerateResource.cache
+C:\Programm Files\Projects\AndonWatcher\obj\Release\AndonTracker.vbproj.CoreCompileInputs.cache
+C:\Programm Files\Projects\AndonWatcher\obj\Release\AndonTracker.exe
+C:\Programm Files\Projects\AndonWatcher\obj\Release\AndonTracker.xml
+C:\Programm Files\Projects\AndonWatcher\obj\Release\AndonTracker.pdb
+C:\Programm Files\Projects\FabWatcher - Copy\bin\Release\FabTracker.exe.config
+C:\Programm Files\Projects\FabWatcher - Copy\bin\Release\FabTracker.exe
+C:\Programm Files\Projects\FabWatcher - Copy\bin\Release\FabTracker.pdb
+C:\Programm Files\Projects\FabWatcher - Copy\bin\Release\FabTracker.xml
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Release\AndonTracker.vbproj.AssemblyReference.cache
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Release\FabTracker.AndonWatcher.resources
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Release\FabTracker.Resources.resources
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Release\AndonTracker.vbproj.GenerateResource.cache
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Release\AndonTracker.vbproj.CoreCompileInputs.cache
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Release\FabTracker.exe
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Release\FabTracker.xml
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Release\FabTracker.pdb

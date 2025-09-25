@@ -1,0 +1,60 @@
+C:\Programm Files\Projects\WindowsApp1\bin\Debug\AndonTracker.exe.config
+C:\Programm Files\Projects\WindowsApp1\bin\Debug\AndonTracker.exe
+C:\Programm Files\Projects\WindowsApp1\bin\Debug\AndonTracker.pdb
+C:\Programm Files\Projects\WindowsApp1\bin\Debug\AndonTracker.xml
+C:\Programm Files\Projects\WindowsApp1\obj\Debug\AndonTracker.vbprojAssemblyReference.cache
+C:\Programm Files\Projects\WindowsApp1\obj\Debug\AndonTracker.vbproj.GenerateResource.cache
+C:\Programm Files\Projects\WindowsApp1\obj\Debug\AndonTracker.exe
+C:\Programm Files\Projects\WindowsApp1\obj\Debug\AndonTracker.xml
+C:\Programm Files\Projects\WindowsApp1\obj\Debug\AndonTracker.pdb
+C:\Programm Files\Projects\WindowsApp1\obj\Debug\AndonTracker.Resources.resources
+C:\Programm Files\Projects\WindowsApp1\obj\Debug\AndonTracker.AndonWatcher.resources
+C:\Programm Files\Projects\AndonWatcher\bin\Debug\AndonTracker.exe.config
+C:\Programm Files\Projects\AndonWatcher\bin\Debug\AndonTracker.exe
+C:\Programm Files\Projects\AndonWatcher\bin\Debug\AndonTracker.pdb
+C:\Programm Files\Projects\AndonWatcher\bin\Debug\AndonTracker.xml
+C:\Programm Files\Projects\AndonWatcher\obj\Debug\AndonTracker.AndonWatcher.resources
+C:\Programm Files\Projects\AndonWatcher\obj\Debug\AndonTracker.Resources.resources
+C:\Programm Files\Projects\AndonWatcher\obj\Debug\AndonTracker.vbproj.GenerateResource.cache
+C:\Programm Files\Projects\AndonWatcher\obj\Debug\AndonTracker.exe
+C:\Programm Files\Projects\AndonWatcher\obj\Debug\AndonTracker.xml
+C:\Programm Files\Projects\AndonWatcher\obj\Debug\AndonTracker.pdb
+C:\Programm Files\Projects\AndonWatcher\obj\Debug\AndonTracker.vbproj.AssemblyReference.cache
+C:\Programm Files\Projects\AndonWatcher\obj\Debug\AndonTracker.vbproj.CoreCompileInputs.cache
+C:\Programm Files\Projects\AndonWatcher - Copy\bin\Debug\AndonTracker.exe.config
+C:\Programm Files\Projects\AndonWatcher - Copy\bin\Debug\AndonTracker.exe
+C:\Programm Files\Projects\AndonWatcher - Copy\bin\Debug\AndonTracker.pdb
+C:\Programm Files\Projects\AndonWatcher - Copy\bin\Debug\AndonTracker.xml
+C:\Programm Files\Projects\AndonWatcher - Copy\obj\Debug\AndonTracker.vbproj.AssemblyReference.cache
+C:\Programm Files\Projects\AndonWatcher - Copy\obj\Debug\AndonTracker.AndonWatcher.resources
+C:\Programm Files\Projects\AndonWatcher - Copy\obj\Debug\AndonTracker.Resources.resources
+C:\Programm Files\Projects\AndonWatcher - Copy\obj\Debug\AndonTracker.vbproj.GenerateResource.cache
+C:\Programm Files\Projects\AndonWatcher - Copy\obj\Debug\AndonTracker.vbproj.CoreCompileInputs.cache
+C:\Programm Files\Projects\AndonWatcher - Copy\obj\Debug\AndonTracker.exe
+C:\Programm Files\Projects\AndonWatcher - Copy\obj\Debug\AndonTracker.xml
+C:\Programm Files\Projects\AndonWatcher - Copy\obj\Debug\AndonTracker.pdb
+C:\Programm Files\Projects\FabWatcher\obj\Debug\AndonTracker.vbproj.AssemblyReference.cache
+C:\Programm Files\Projects\FabWatcher\obj\Debug\AndonTracker.vbproj.GenerateResource.cache
+C:\Programm Files\Projects\FabWatcher\obj\Debug\AndonTracker.vbproj.CoreCompileInputs.cache
+C:\Programm Files\Projects\FabWatcher\bin\Debug\FabTracker.exe.config
+C:\Programm Files\Projects\FabWatcher\bin\Debug\FabTracker.exe
+C:\Programm Files\Projects\FabWatcher\bin\Debug\FabTracker.pdb
+C:\Programm Files\Projects\FabWatcher\bin\Debug\FabTracker.xml
+C:\Programm Files\Projects\FabWatcher\obj\Debug\FabTracker.AndonWatcher.resources
+C:\Programm Files\Projects\FabWatcher\obj\Debug\FabTracker.Resources.resources
+C:\Programm Files\Projects\FabWatcher\obj\Debug\FabTracker.exe
+C:\Programm Files\Projects\FabWatcher\obj\Debug\FabTracker.xml
+C:\Programm Files\Projects\FabWatcher\obj\Debug\FabTracker.pdb
+C:\Programm Files\Projects\FabWatcher - Copy\bin\Debug\FabTracker.exe.config
+C:\Programm Files\Projects\FabWatcher - Copy\bin\Debug\FabTracker.exe
+C:\Programm Files\Projects\FabWatcher - Copy\bin\Debug\FabTracker.pdb
+C:\Programm Files\Projects\FabWatcher - Copy\bin\Debug\FabTracker.xml
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Debug\AndonTracker.vbproj.AssemblyReference.cache
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Debug\FabTracker.AndonWatcher.resources
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Debug\FabTracker.Resources.resources
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Debug\AndonTracker.vbproj.GenerateResource.cache
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Debug\AndonTracker.vbproj.CoreCompileInputs.cache
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Debug\FabTracker.exe
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Debug\FabTracker.xml
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Debug\FabTracker.pdb
+C:\Programm Files\Projects\FabWatcher - Copy\obj\Debug\FabTracker.exe.config
